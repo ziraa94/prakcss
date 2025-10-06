@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin - Toko Elektronik</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div>
+        <div class="headline">Panel Admin</div>
+        <div class="kv">Kelola data member & produk</div>
+      </div>
+      <div>
+        <a class="btn btn-ghost" href="dashboard.html">Kembali ke Dashboard</a>
+      </div>
+    </header>
+
+    <section style="margin-top:18px;display:grid;gap:18px">
+      <!-- Tabel Member / Client -->
+      <div>
+        <h3 class="kv">Tabel Member / Client</h3>
+        <table class="table" aria-label="Tabel Member">
+          <thead><tr>
+            <th>#</th><th>Nama</th><th>Email</th><th>Telepon</th><th>Role</th><th>Aksi</th>
+          </tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Siti</td><td>ibusiti@mail.com</td><td>0812345678</td><td>User</td><td><button class="btn" style="padding:6px 8px;font-size:13px">Edit</button></td></tr>
+            <tr><td>2</td><td>Budi</td><td>budi05@mail.com</td><td>0812987654</td><td>Member</td><td><button class="btn" style="padding:6px 8px;font-size:13px">Edit</button></td></tr>
+            <tr><td>3</td><td>Andi</td><td>andi123@mail.com</td><td>0813000000</td><td>Admin</td><td><button class="btn" style="padding:6px 8px;font-size:13px">Edit</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Tabel Produk Kategori -->
+      <div>
+        <h3 class="kv">Tabel Produk</h3>
+        <table class="table" aria-label="Tabel Produk">
+          <thead><tr>
+            <th>#</th><th>Produk</th><th>Kategori</th><th>Harga</th><th>Stok</th><th>Aksi</th>
+          </tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Smart TV 42"</td><td>Televisi</td><td>Rp 4.500.000</td><td>12</td><td><button class="btn" style="padding:6px 8px;font-size:13px">Edit</button></td></tr>
+            <tr><td>2</td><td>Kulkas 2P</td><td>Kulkas</td><td>Rp 3.200.000</td><td>8</td><td><button class="btn" style="padding:6px 8px;font-size:13px">Edit</button></td></tr>
+            <tr><td>3</td><td>Laptop 14"</td><td>Laptop</td><td>Rp 7.800.000</td><td>5</td><td><button class="btn" style="padding:6px 8px;font-size:13px">Edit</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
